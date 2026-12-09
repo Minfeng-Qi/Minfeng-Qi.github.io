@@ -336,3 +336,19 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .publist li { margin: 0 0 10px; font-size: 0.95rem; color: var(--muted); }
 .publist .pl-title { color: var(--ink); font-family: var(--serif); font-weight: 600; }
 .publist em { color: var(--ink); }
+
+.profile__cn { margin: -4px 0 8px; color: var(--muted); font-size: 1.05rem; letter-spacing: 0.08em; }
+.profile__contact {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  word-break: break-word;
+}
+.plain { padding-left: 18px; margin: 0; }
+.plain li { margin-bottom: 8px; }
+@media (max-width: 820px) {
+  .profile__contact { grid-column: 1 / -1; }
+}

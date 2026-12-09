@@ -37,6 +37,7 @@
       <li><a href="#news">News</a></li>
       <li><a href="#publications">Publications</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#service">Service</a></li>
       <li><a href="#education">Education</a></li>
       <li><a href="/blog/">Blog</a></li>
     </ul>
@@ -49,12 +50,12 @@
   <aside class="profile">
     <img class="profile__photo" src="/images/me.jpg" alt="Portrait of Minfeng Qi" width="413" height="531">
     <h1 class="profile__name">Minfeng Qi</h1>
-    <!-- TODO: add your title on the line below, e.g. "Assistant Professor" -->
-    <p class="profile__role">Faculty of Data Science</p>
-    <p class="profile__affil">City University of Macau<br>Macau SAR, China</p>
+    <p class="profile__cn" lang="zh-Hant">戚敏鋒</p>
+    <p class="profile__role">Assistant Professor</p>
+    <p class="profile__affil">Faculty of Data Science<br>City University of Macau<br>Macau SAR, China</p>
 
     <ul class="profile__links">
-      <li><a href="mailto:minfeng.qi7@gmail.com">
+      <li><a href="mailto:mfqi@cityu.edu.mo">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
         Email</a></li>
       <li><a href="https://scholar.google.com/citations?user=9KUc_KQAAAAJ">
@@ -73,6 +74,12 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
         Blog</a></li>
     </ul>
+
+    <div class="profile__contact">
+      <div>mfqi@cityu.edu.mo</div>
+      <div>(853) 8590 2981</div>
+      <div>Office T406, City University of Macau (Taipa)</div>
+    </div>
   </aside>
 
   <!-- ============ MAIN CONTENT ============ -->
@@ -81,8 +88,9 @@
     <section id="about">
       <h2>About</h2>
       <p>
-        I am a researcher at the Faculty of Data Science,
-        <a href="https://www.cityu.edu.mo/">City University of Macau</a>.
+        I am an Assistant Professor at the Faculty of Data Science,
+        <a href="https://www.cityu.edu.mo/">City University of Macau</a>,
+        where I supervise master's students and co-supervise PhD students.
         I work on the security of <strong>blockchain systems</strong> and
         <strong>AI systems</strong>, including Bitcoin Layer 2 and inscription
         protocols, Ethereum smart contracts and account abstraction, federated learning,
@@ -90,10 +98,12 @@
         large-scale empirical measurement with the design of new attacks and defenses.
       </p>
       <p>
-        I received my PhD in Information Technology from
-        <a href="https://www.swinburne.edu.au/">Swinburne University of Technology</a>,
-        a Master of Information Systems from <a href="https://www.monash.edu/">Monash University</a>,
-        and a Bachelor's degree from Zhejiang Gongshang University.
+        I received my PhD from
+        <a href="https://www.swinburne.edu.au/">Swinburne University of Technology</a> in 2023
+        and a Master of Information Systems from <a href="https://www.monash.edu/">Monash University</a> in 2019.
+        Before joining CityU Macau, I worked as a blockchain security consultant at an Australian
+        blockchain startup and taught at Monash University and Swinburne. I have more than five years
+        of smart contract development experience and over a year of industry experience in smart contract auditing.
       </p>
 
       <h3>Research Interests</h3>
@@ -272,11 +282,20 @@
       <h2>Experience</h2>
       <ul class="timeline">
         <li>
-          <!-- TODO: add start year and title -->
+          <!-- TODO: add your start year, e.g. "2024 – Present" -->
           <div class="timeline__when">Present</div>
           <div class="timeline__what">
-            <div class="timeline__title">Faculty of Data Science</div>
-            <div class="timeline__org">City University of Macau</div>
+            <div class="timeline__title">Assistant Professor</div>
+            <div class="timeline__org">Faculty of Data Science, City University of Macau</div>
+            <div class="timeline__note">Master's supervisor and PhD co-supervisor. Research on blockchain, data sharing, smart contract security and LLM privacy.</div>
+          </div>
+        </li>
+        <li>
+          <div class="timeline__when">Industry</div>
+          <div class="timeline__what">
+            <div class="timeline__title">Blockchain Security Consultant</div>
+            <div class="timeline__org">Blockchain startup, Australia</div>
+            <div class="timeline__note">Smart contract auditing and Web3 security.</div>
           </div>
         </li>
         <li>
@@ -287,6 +306,41 @@
           </div>
         </li>
       </ul>
+
+      <h3>Teaching</h3>
+      <ul class="timeline">
+        <li>
+          <div class="timeline__when">2023.07 – 2023.12</div>
+          <div class="timeline__what">
+            <div class="timeline__title">COS30049 Computing Technology Innovation Project</div>
+            <div class="timeline__org">Swinburne University of Technology</div>
+          </div>
+        </li>
+        <li>
+          <div class="timeline__when">2021.02 – 2023.11</div>
+          <div class="timeline__what">
+            <div class="timeline__title">FIT9136 Algorithms and Programming Foundations in Python</div>
+            <div class="timeline__org">Monash University (Teaching Associate)</div>
+          </div>
+        </li>
+        <li>
+          <div class="timeline__when">2021.02 – 2022.02</div>
+          <div class="timeline__what">
+            <div class="timeline__title">FIT5147 Data Exploration and Visualisation</div>
+            <div class="timeline__org">Monash University (Teaching Associate)</div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="service">
+      <h2>Service &amp; Funding</h2>
+      <ul class="plain">
+        <!-- TODO: check the wording of your role at these conferences (chair / session chair / organizing committee) -->
+        <li><strong>Conference roles:</strong> IEEE Blockchain 2022, NSS 2022, ICA3PP 2021.</li>
+        <li><strong>Reviewer:</strong> IEEE Internet of Things Journal, among other journals and conferences.</li>
+        <li><strong>Funding:</strong> Research supported by Ethereum Research and CSIRO Data61; participant in several Australian Research Council projects.</li>
+      </ul>
     </section>
 
     <section id="education">
@@ -295,7 +349,7 @@
         <li>
           <div class="timeline__when">2020 – 2023</div>
           <div class="timeline__what">
-            <div class="timeline__title">PhD, Information Technology</div>
+            <div class="timeline__title">PhD</div>
             <div class="timeline__org">Swinburne University of Technology, Australia</div>
           </div>
         </li>
